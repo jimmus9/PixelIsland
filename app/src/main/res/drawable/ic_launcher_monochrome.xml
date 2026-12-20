@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Capsule outline inside 66dp adaptive safe zone -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M37,43h34a11,11 0,0 1,11 11a11,11 0,0 1,-11 11h-34a11,11 0,0 1,-11 -11a11,11 0,0 1,11 -11z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8" />
+    <!-- Camera lens ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38,49a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,52a2,2 0,1 1,0 4a2,2 0,1 1,0 -4z" />
+    <!-- 4 minimal audio wave bars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,51a1.4,1.4 0,0 1,2.8 0v6a1.4,1.4 0,0 1,-2.8 0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,48a1.4,1.4 0,0 1,2.8 0v12a1.4,1.4 0,0 1,-2.8 0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M69,49.8a1.4,1.4 0,0 1,2.8 0v8.4a1.4,1.4 0,0 1,-2.8 0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M74,52a1.4,1.4 0,0 1,2.8 0v4a1.4,1.4 0,0 1,-2.8 0z" />
+</vector>

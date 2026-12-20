@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pixel Island</string>
+    <string name="accessibility_service_label">Pixel Island Overlay</string>
+    <string name="accessibility_service_description">Dibuja la cápsula interactiva de Pixel Island alrededor de la cámara frontal para mostrar música, llamadas, videollamadas y notificaciones. No lee ni recopila el contenido de tu pantalla.</string>
+    <string name="notification_listener_label">Pixel Island Notificaciones y Multimedia</string>
+</resources>
